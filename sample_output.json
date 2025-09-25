@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "company_name": "Microsoft",
+  "stock_code": "MSFT",
+  "analysis": {
+    "company_name": "Microsoft",
+    "stock_code": "MSFT",
+    "newsdesc": "Recent news articles about Microsoft include strong quarterly earnings with revenue growth in Azure cloud services, new AI partnerships with OpenAI, expansion of Microsoft 365 Copilot features, and positive analyst ratings. The company reported better-than-expected Q4 results with Azure revenue growing 29% year-over-year. Microsoft also announced new AI integrations across its product suite and continued investment in cloud infrastructure.",
+    "sentiment": "Positive",
+    "people_names": [
+      "Satya Nadella",
+      "Amy Hood",
+      "Brad Smith"
+    ],
+    "places_names": [
+      "Redmond",
+      "Seattle",
+      "Washington"
+    ],
+    "other_companies_referred": [
+      "OpenAI",
+      "Google",
+      "Amazon",
+      "Apple"
+    ],
+    "related_industries": [
+      "Cloud Computing",
+      "Artificial Intelligence",
+      "Enterprise Software",
+      "Gaming"
+    ],
+    "market_implications": "Positive outlook for Microsoft stock due to strong cloud growth, AI leadership position, and expanding enterprise adoption. The company's strategic partnerships and continued innovation in AI and cloud services position it well for sustained growth. Analysts expect continued momentum in Azure and Office 365 segments.",
+    "confidence_score": 0.87
+  },
+  "news_articles_count": 8,
+  "processing_time": 15.23,
+  "timestamp": "2024-01-15T14:30:45.123456",
+  "mlflow_run_id": "abc123def456ghi789"
+}
